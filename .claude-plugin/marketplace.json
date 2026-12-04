@@ -1,0 +1,29 @@
+{
+  "name": "formularios-gananciales-y-parejas-de-hecho-escritos-y-documentos",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Gananciales, regímenes económicos y parejas de hecho — Escritos de trámite, Comunicaciones y cartas y Actas, estatutos y escrituras · España (49 formularios). Para la economía de la familia: capitulaciones matrimoniales, régimen de gananciales y de separación de bienes, inventario y liquidación de la sociedad de gananciales, compensación económica, parejas de hecho y estables (también forales) y donaciones entre cónyuges. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "formularios-gananciales-y-parejas-de-hecho-escritos-y-documentos",
+      "source": "./",
+      "description": "Gananciales, regímenes económicos y parejas de hecho — Escritos de trámite, Comunicaciones y cartas y Actas, estatutos y escrituras · España (49 formularios). Para la economía de la familia: capitulaciones matrimoniales, régimen de gananciales y de separación de bienes, inventario y liquidación de la sociedad de gananciales, compensación económica, parejas de hecho y estables (también forales) y donaciones entre cónyuges. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "civil",
+        "familia"
+      ]
+    }
+  ]
+}
